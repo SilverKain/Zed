@@ -7,6 +7,21 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "git": {
+    "disable_git": false,
+    "date_format": "locale"
+  },
+  "restore_on_startup": "last_session",
+  "on_new_window": "empty_tab",
+  "git_panel": {
+    "date_style": "relative"
+  },
+  "terminal": {
+    "show_count_badge": false
+  },
+  "redact_private_values": false,
+  "auto_update": false,
+  "ui_locale": "ru-RU",
   "collaboration_panel": {
     "button": false
   },
@@ -29,10 +44,21 @@
     }
   },
   "project_panel": {
+    "sort_order": "default",
+    "sort_mode": "directories_first",
+    "hide_root": false,
+    "bold_folder_labels": false,
+    "git_status": true,
+    "folder_indicator": "chevron",
+    "file_icons": true,
+    "entry_spacing": "comfortable",
     "dock": "left"
   },
   "agent": {
+    "enable_feedback": false,
+    "limit_content_width": true,
     "threads_sidebar": {
+      "auto_open": true,
       "default_width": 300.0,
       "position": "right"
     },
